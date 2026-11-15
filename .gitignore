@@ -49,3 +49,4 @@ scripts/load/
 *.bak
 
 *.csv
+config.bat
